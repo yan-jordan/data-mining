@@ -1,0 +1,3 @@
+Quantum computing leverages the principles of superposition and entanglement
+to perform certain computations far more efficiently than classical computers.
+Building stable qubits remains one of the biggest engineering challenges.

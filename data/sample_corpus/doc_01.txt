@@ -1,0 +1,4 @@
+Artificial intelligence is transforming modern software engineering practices.
+Teams now rely on machine learning models to automate testing, code review,
+and even bug triage. This shift requires engineers to understand both
+traditional software design and the statistical nature of ML systems.

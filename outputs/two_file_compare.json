@@ -1,0 +1,11 @@
+{
+  "file_a": "data/sample_corpus/doc_01.txt",
+  "file_b": "data/sample_corpus/doc_02.txt",
+  "degenerate_input_detected": false,
+  "shingle_size": 4,
+  "exact_jaccard_similarity": 0.16,
+  "minhash_estimated_similarity": 0.1562,
+  "num_perm": 128,
+  "simhash_similarity": 0.7188,
+  "simhash_hamming_distance": 18
+}

@@ -1,0 +1,25 @@
+# محیط مجازی و بایت‌کد پایتون
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# داده‌های خام (نباید در گیت‌هاب قرار گیرند)
+data/raw/
+data/processed/
+
+# خروجی‌های تولیدی محلی (در صورت نیاز می‌توان outputs/ نمونه را نگه داشت)
+*.egg-info/
+build/
+dist/
+
+# فایل‌های محیط توسعه
+.vscode/
+.idea/
+.DS_Store
+
+# چک‌پوینت نوت‌بوک
+.ipynb_checkpoints/
+
+# کش pytest
+.pytest_cache/

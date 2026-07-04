@@ -1,0 +1,11 @@
+question1,question2,is_duplicate
+"What is the best way to learn machine learning?","What is the best way to learn ML?",1
+"How do I install Python on Windows?","How can I install Python on a Windows machine?",1
+"What is the capital of France?","How do I bake a chocolate cake?",0
+"Why is the sky blue?","What causes the sky to appear blue?",1
+"How does a car engine work?","What is the recipe for pancakes?",0
+"What are the benefits of exercise?","What are the advantages of physical activity?",1
+"How do neural networks learn?","What is the population of Japan?",0
+"What is the difference between a list and a tuple in Python?","How do lists differ from tuples in Python?",1
+"What is quantum computing?","How do I reset my email password?",0
+"How can I improve my sleep quality?","What are some tips to sleep better at night?",1

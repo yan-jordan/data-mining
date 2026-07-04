@@ -1,0 +1,4 @@
+Artificial intelligence is transforming modern software development practices.
+Teams increasingly rely on machine learning models to automate testing, code
+review, and bug triage. This change requires developers to understand both
+classic software design and the statistical nature of machine learning systems.

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plagiarism-engine"
+version = "0.1.0"
+description = "Semantic Duplicate & Near-Plagiarism Detection Engine (MinHash+LSH vs TF-IDF SimHash)"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.scripts]
+plagiarism-engine = "plagiarism_engine.cli:main"

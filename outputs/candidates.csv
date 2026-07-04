@@ -1,0 +1,2 @@
+doc_a,doc_b,minhash_estimated_similarity,exact_jaccard_similarity
+doc_01,doc_02,0.2578,0.2245
